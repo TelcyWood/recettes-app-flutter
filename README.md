@@ -1,16 +1,62 @@
-# ff
+# 🍲 Recettes App Flutter – K-Bena
 
-A new Flutter project.
+## 🎯 Objectif du projet
 
-## Getting Started
+Recettes App est une application mobile développée avec Flutter permettant aux utilisateurs de consulter différentes recettes de cuisine, de voir les détails des recettes ainsi que leurs ingrédients à travers une interface simple, moderne et intuitive.
 
-This project is a starting point for a Flutter application.
+Ce projet a été réalisé dans un cadre académique pour démontrer la maîtrise des concepts fondamentaux du développement mobile avec Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Fonctionnalités principales
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Système de connexion simple (Login)
+- Navigation entre les différentes pages avec BottomNavigationBar
+- Affichage d’une liste dynamique de recettes
+- Recherche de recettes
+- Visualisation des détails d’une recette
+- Suppression d’une recette
+- Interface utilisateur moderne orientée cuisine
+- Utilisation de widgets personnalisés (CustomButton, CustomTextField)
+- Gestion d’état avec StatefulWidget
+- Architecture modulaire (models, data, widgets, screens)
+
+---
+
+## 🏗 Architecture du projet
+
+Le projet est organisé comme suit :
+
+lib/
+├── models/
+│   └── recette.dart
+├── data/
+│   └── app_data.dart
+├── widgets/
+│   ├── custom_button.dart
+│   └── custom_textfield.dart
+        recette_card.dart
+├── screens/
+        add_recette_screen.dart    
+│   ├── login_screen.dart
+│   ├── main_page.dart
+│   ├── home_screen.dart
+│   └── recettes_screen.dart
+└── main.dart
+
+---
+
+## 🛠 Technologies utilisées
+
+- Flutter
+- Dart
+- Material Design
+
+---
+
+## ▶️ Instructions pour lancer l’application
+
+### 1. Cloner le projet depuis GitHub
+
+```bash
+git clone https://github.com/TelcyWood/recettes-app-flutter.git
